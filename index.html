@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
+    <style>
+      form {
+        border: 2px solid #333;
+        padding: 20px;
+        width: 400px;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+
+    <h3>Profile Details</h3>
+    <form action="">
+      <label for="">First Name</label>
+      <input type="text" /><br />
+      <label for="">Surname</label>
+      <input type="text" /><br />
+      <label for="">Mobile Number</label>
+      <input type="tel" /><br />
+      <label for="">Email</label>
+      <input type="email" /><br />
+      <label for="">Password</label>
+      <input type="password" /><br />
+      <label for="">Confirm Password</label>
+      <input type="password" /><br />
+      <label for="">DOB</label>
+      <input type="date" /><br />
+
+      Gender:
+
+      <input type="radio" id="male" name="gender" value="Male" />
+      <label for="male">Male</label>
+
+      <input type="radio" id="female" name="gender" value="Female" />
+      <label for="female">Female</label>
+
+      <input type="radio" id="other" name="gender" value="Other" />
+      <label for="other">Other</label><br />
+
+      <label for="">Upload picture</label>
+      <input type="file" /><br />
+      <button type="reset" value="reset">Reset</button>
+    </form>
+
+    <h3>Course details</h3>
+    <form>
+      <label for="">Select Course</label>
+      Here drop down list should come <br />
+      <label for="">Delivery Mode</label>
+      <input type="checkbox" value="" />Online
+      <input type="checkbox" value="" />Offline
+      <br />
+      <label for="">Comments</label>
+      <input type="text" /><br />
+      <button type="submit" value="submit">Submit</button>
+    </form>
+  </body>
+</html>
